@@ -98,3 +98,10 @@ Você está desenvolvendo uma aplicação de cadastro acadêmico utilizando Java
             String area
             boolean ativo
         }
+
+
+
+        echo "# Atividade Microservicos - Guilherme" >> README.md
+git add .
+git commit -m "Atividade-MicroServicos"
+git push
